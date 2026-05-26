@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Choose Date 💖</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#fff7fa;
+font-family:Arial;
+}
+
+.box{
+background:white;
+padding:40px;
+border-radius:25px;
+width:400px;
+text-align:center;
+box-shadow:0 0 20px rgba(0,0,0,0.1);
+}
+
+h1{
+color:#7d1d3f;
+}
+
+input{
+width:90%;
+padding:15px;
+margin-top:20px;
+border-radius:15px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+button{
+margin-top:25px;
+width:100%;
+padding:15px;
+border:none;
+border-radius:20px;
+background:#ff9ec1;
+font-size:18px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>So... when are you free? 🗓️</h1>
+
+<input type="date" id="date">
+
+<input type="time" id="time">
+
+<button onclick="saveDate()">
+Set The Date 💖
+</button>
+
+</div>
+
+<script>
+
+function saveDate(){
+
+const date=document.getElementById("date").value;
+const time=document.getElementById("time").value;
+
+localStorage.setItem("selectedDate",date);
+localStorage.setItem("selectedTime",time);
+
+window.location.href="food.html";
+}
+
+</script>
+
+</body>
+</html>
